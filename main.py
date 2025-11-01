@@ -1,0 +1,15 @@
+numbers={0,2,3,4,5,9,7,6,8}
+print(numbers)
+numbers.add(1)
+numbers.remove(2)
+print(numbers)
+set1={1,2,3,4}
+set2={3,4,5,6}
+print(set1.union(set2))
+print(set1.intersection(set2))
+print(set1.difference(set2))
+print(set2.difference(set1))
+print(set1.symmetric_difference(set2))
+set3={1,2,3}
+set4={1,2,3,4,5}
+print(set3.issubset(set4))
